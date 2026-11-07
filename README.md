@@ -59,7 +59,7 @@ The **Mower** page appears in the sidebar.
 
 ## Tips
 
-- **Seeing the route.** The planned route is shown while a job runs, if the mower shares it. In the Mammotion integration's options, turn on **Fetch mow path** so it reaches Home Assistant.
+- **Seeing the route.** The planned route is shown while a job runs, if the mower shares it. The Mammotion integration has a **Fetch mow path** option for this, but it is expensive: every attempt sends hundreds of requests to the mower, and the integration throttles itself at 600 sends in 12 hours, after which the mower can drop out of Home Assistant. Leave it off unless you need the route on the map.
 - **The mowed trail** is recorded by Home Assistant during the job, so it starts again after a restart.
 - **Several mowers?** Pick one from the selector at the top of the page.
 - **Hatched areas** are a strong hint, not a verdict: if a route arrives in parts, a gap can show before the rest of it does.

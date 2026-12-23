@@ -5,7 +5,7 @@ from __future__ import annotations
 from homeassistant.config_entries import ConfigEntryState
 from homeassistant.core import HomeAssistant
 from homeassistant.setup import async_setup_component
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.mammotion_swath.const import DOMAIN, PANEL_TITLE, PANEL_URL_PATH
 from custom_components.mammotion_swath.discovery import async_discover_mowers
